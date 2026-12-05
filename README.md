@@ -11,6 +11,8 @@
 
 | 対象 | リージョン | AMI | SSHアカウント |
 | --- | --- | --- | --- |
+| [ISUCON2026 Docker](https://github.com/matsuu/aws-isucon/tree/main/isucon2026-docker) | ap-northeast-1 | 未提供（Packerでビルド） | ubuntu |
+| [ISUCON2026 standalone](https://github.com/matsuu/aws-isucon/tree/main/isucon2026-standalone) | ap-northeast-1 | 未提供（Packerでビルド） | ubuntu |
 | [ISUCON5予選](https://github.com/matsuu/aws-isucon/tree/main/isucon5-qualify)   | ap-northeast-1 | [ami-02bf29df37238d015](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#ImageDetails:imageId=ami-02bf29df37238d015) | ubuntu |
 | [ISUCON6予選](https://github.com/matsuu/aws-isucon/tree/main/isucon6-qualify)   | ap-northeast-1 | [ami-01bc98cbbd26722b0](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#ImageDetails:imageId=ami-01bc98cbbd26722b0) | ubuntu |
 | [ISUCON7予選](https://github.com/matsuu/aws-isucon/tree/main/isucon7-qualify)   | ap-northeast-1 | [ami-0cc65d9c4d98c4ad9](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#ImageDetails:imageId=ami-0cc65d9c4d98c4ad9) | ubuntu |
